@@ -1,0 +1,22 @@
+{
+  "name": "grammy-raw-bot-tgcloud",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "deploy": "tgcloud push",
+    "migrate": "tgcloud migrate",
+    "setup:bot": "tgcloud run lib/setup",
+    "status": "tgcloud status",
+    "test": "node scripts/validate.mjs && vitest run",
+    "test:watch": "vitest",
+    "webhook": "tgcloud webhook"
+  },
+  "devDependencies": {
+    "@tgcloud/cli": "^0.1.2",
+    "vitest": "^4.1.10"
+  }
+}
